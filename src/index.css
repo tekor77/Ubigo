@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* Smooth scroll and reveal effects */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar on the right edge while keeping scroll functionality */
+html, body {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari, Opera */
+}
+
+/* Ensure all content sections are always visible and never hidden with opacity 0 */
+.reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.reveal.show {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+.navbar.scrolled {
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: 0 10px 30px rgba(63, 35, 92, 0.10);
+}
+
+/* Responsive Member Mobile Hamburger Menu */
+@media (max-width: 700px) {
+  .member-desktop-nav-item {
+    display: none !important;
+  }
+  .member-mobile-nav-item {
+    display: flex !important;
+  }
+}
+
+@media (min-width: 701px) {
+  .member-mobile-nav-item {
+    display: none !important;
+  }
+}

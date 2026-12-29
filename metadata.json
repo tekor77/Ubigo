@@ -1,0 +1,6 @@
+{
+  "name": "UBIGO - Es Ubi Ungu Creamy",
+  "description": "UBIGO - Es Ubi Ungu Creamy. Segarnya Ubi dalam Setiap Tegukan. Desa Kademangaran, Dukuhturi, Tegal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
